@@ -40,6 +40,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Isabelle](https://isabelle.in.tum.de/) - Generic proof assistant.
 * [HOL](https://hol-theorem-prover.org/) - Proof assistant for higher-order logic.
 * [LEAN](https://leanprover.github.io/) - Theorem prover developed at Microsoft Research.
+* [lean-certificates](https://github.com/metavert-io/lean-certificates) - Lean 4 libraries that turn solver certificates into theorems checked by the Lean kernel: LRAT proofs from SAT solvers (RUP steps only, as CaDiCaL's `--lrat` writes them by default), witness tables, and exact sum-of-squares and positive-semidefinite certificates. Each CNF encoder is proved sound once in Lean, so a buggy solver or script cannot make a false statement pass. Nothing is evaluated natively (no `native_decide`).
 * [ProofOS](https://github.com/Aevion-ai/ProofOS) - Receipt-chained proof obligation ledger for Lean 4. Publishes a machine-readable open-obligation surface (Godel register) with SHA-256 canonical receipts and a multi-agent counsel colony for adversarial review.
 * [Verity](https://github.com/th0rgal/verity) - Lean 4 framework for formally specified and verified smart contracts, with EVM-oriented compilation.
 * [K Framework](http://www.kframework.org/index.php/Main_Page) - Rewrite-based executable semantic framework.
