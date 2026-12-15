@@ -57,6 +57,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 #### Linting and Parsing
 
 * [ivy-syntax-highlight](https://github.com/Consensys/ivy-syntax-highlight) - Bare minimum syntax highlight definitions (most likely incomplete) for the Ivy language.
+* [tla-plus-model-checking-helper](https://github.com/JwP-O7O/tla-plus-model-checking-helper) - Pure Python CLI for statically linting TLA+ specifications, diagnosing TLC counterexamples with state-by-state variable diffs and lasso-loop analysis, generating `.cfg` files, and scaffolding distributed-systems patterns.
 
 ### Languages
 
