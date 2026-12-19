@@ -60,6 +60,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 
 ### Languages
 
+* [Rattle](https://github.com/anthropics/rattle) - Anthropic's Rust-like verified programming language (Dec 2026, research preview): `requires`/`ensures` contracts with machine-checked proofs via the AnTT proof assistant, carried down to x86 bytes. Unofficial A-to-Z guide with examples: [awesome-rattle](https://github.com/Beig-Rules/awesome-rattle).
 * [ivy](https://kenmcmil.github.io/ivy/) - IVy is a research tool/language intended to allow interactive development of protocols and their proofs of correctness and to provide a platform for developing and experimenting with automated proof techniques.
 * [Caml](https://caml.inria.fr/) - Caml is a general-purpose programming language, designed with program safety and reliability in mind. It is very expressive, yet easy to learn and use. Caml supports functional, imperative, and object-oriented programming styles. It has been developed and distributed by INRIA, a French research institute in computer science and applied mathematics, since 1985. 
 
