@@ -48,6 +48,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Frama-C](https://frama-c.com/) - Frama-C is an extensible and collaborative platform dedicated to source-code analysis of C software.
 * [KERN](https://github.com/newmathphys/kern) - Zero-trust verification gateway: a claim is admitted only with machine evidence. It re-checks every Z3 `unsat` proof DAG inside its own Zig kernel, records verdicts in a Belnap B4 lattice, ships 42 Lean 4 theorems (0 `sorry`), and verifies `@kern:requires`/`@kern:ensures` contracts in Python, Zig, C and Rust (including i32 overflow and division by zero). Source-available under the PolyForm Noncommercial 1.0.0 licence.
 * [z3cache](https://github.com/z3cache/z3cache) - Drop-in replacement for the `z3` binary that caches solver answers, so that [Verus](https://github.com/verus-lang/verus) proofs already checked in one run or git worktree are not re-proved in another. A cache hit is an exact replay: the same Z3 binary once gave that answer to the same command sequence.
+* [rattle-explain](https://github.com/Socialpranker/rattle-explain) - Unofficial GitHub Action and Claude Code skill for Rattle, Anthropic's verified systems language. It checks the contracts rather than the proofs: on each pull request it reports which `requires`/`ensures` promises got weaker and which wrong function bodies the contracts still accept.
 
 
 #### Coverage
