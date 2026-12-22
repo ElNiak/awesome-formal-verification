@@ -62,6 +62,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 
 * [ivy](https://kenmcmil.github.io/ivy/) - IVy is a research tool/language intended to allow interactive development of protocols and their proofs of correctness and to provide a platform for developing and experimenting with automated proof techniques.
 * [Caml](https://caml.inria.fr/) - Caml is a general-purpose programming language, designed with program safety and reliability in mind. It is very expressive, yet easy to learn and use. Caml supports functional, imperative, and object-oriented programming styles. It has been developed and distributed by INRIA, a French research institute in computer science and applied mathematics, since 1985. 
+* [Una](https://una-lang.org) - Una is a verification-first programming language for code written by AI agents. Contracts (`requires`, `ensures`) are proven per function with Z3 through SMT-LIB, a solver `unknown` is an error, and capabilities and information-flow labels are checked at compile time.
 
 ## Hardware Verification
 
