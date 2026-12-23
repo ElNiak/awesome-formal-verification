@@ -62,6 +62,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 
 * [ivy](https://kenmcmil.github.io/ivy/) - IVy is a research tool/language intended to allow interactive development of protocols and their proofs of correctness and to provide a platform for developing and experimenting with automated proof techniques.
 * [Caml](https://caml.inria.fr/) - Caml is a general-purpose programming language, designed with program safety and reliability in mind. It is very expressive, yet easy to learn and use. Caml supports functional, imperative, and object-oriented programming styles. It has been developed and distributed by INRIA, a French research institute in computer science and applied mathematics, since 1985. 
+* [Tbench Zero](https://github.com/Tbench-AI/zero) - Apache-2.0 Z3-verified GPU kernel language that proves bounds, alignment, numerical preconditions, barrier uniformity, and shared-memory race freedom before compiling to standalone CUDA, AMD ROCm HIP, and CPU C11.
 
 ## Hardware Verification
 
