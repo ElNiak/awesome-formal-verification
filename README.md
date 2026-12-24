@@ -50,6 +50,8 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [z3cache](https://github.com/z3cache/z3cache) - Drop-in replacement for the `z3` binary that caches solver answers, so that [Verus](https://github.com/verus-lang/verus) proofs already checked in one run or git worktree are not re-proved in another. A cache hit is an exact replay: the same Z3 binary once gave that answer to the same command sequence.
 
 
+* [maraca](https://github.com/apenugon/maraca) - Zero-Bazel package manager, native driver, contract mutation tester, and verified package registry ([maraca.dev](https://maraca.dev)) for the Rattle language and AnTT proof assistant, with sandboxed server-side proof verification and live AnTT kernel contract-refinement proofs.
+
 #### Coverage
 
 * [A Practical Approach to Coverage in Model Checking](https://www.cs.huji.ac.il/~ornak/publications/cav01.pdf) - Scientific paper.
