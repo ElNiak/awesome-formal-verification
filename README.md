@@ -190,6 +190,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
   * [Coq Proof Assistant and Its Applications to Programming-Language Semantics](https://www.youtube.com/playlist?list=PLt7hcIEdZLAnO7AawDQkHwE7RtwPDOFEc)
 * [Type-Drive Development in Idris - Edwin Brady](https://www.youtube.com/watch?v=X36ye-1x_HQ)
 * [Benjamin Pierce - Software Foundations Course](https://www.youtube.com/playlist?list=PLGCr8P_YncjUT7gXUVJWSoefQ40gTOz89)
+* [Lean 4 from Scratch - Jannes Stubbemann](https://www.youtube.com/playlist?list=PLDYDbr2AVILY) - Beginner video course on Lean 4 in 29 short episodes, presented by an AI avatar, with [exercises](https://github.com/stubbi/lean-4-from-scratch).
 * [Learning Automated Theorem Proving](https://cs.stackexchange.com/questions/820/learning-automated-theorem-proving) - Stackexchange post about learning.
 
 ## More
