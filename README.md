@@ -56,6 +56,8 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [SPARK](https://en.wikipedia.org/wiki/SPARK_(programming_language)) - A subset of [Ada](https://en.wikipedia.org/wiki/Ada_(programming_language)) designed for deductive formal verification, with preconditions, postconditions, loop invariants, and termination variants. Supports modular, incremental verification of absence of runtime errors and functional correctness. The toolchain can be installed through the [Alire](https://alire.ada.dev/) package manager.
 
 
+* [maraca](https://github.com/apenugon/maraca) - Zero-Bazel package manager, native driver, contract mutation tester, and verified package registry ([maraca.dev](https://maraca.dev)) for the Rattle language and AnTT proof assistant, with sandboxed server-side proof verification and live AnTT kernel contract-refinement proofs.
+
 #### Coverage
 
 * [A Practical Approach to Coverage in Model Checking](https://www.cs.huji.ac.il/~ornak/publications/cav01.pdf) - Scientific paper.
