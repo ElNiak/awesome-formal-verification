@@ -58,6 +58,87 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Proven](https://github.com/proven-api/Proven) - API framework for coding agents, built on Rattle. People approve AnTT contracts, and an agent writes the handlers and machine-checked proofs.
 * [rattle-pm](https://github.com/Zdgsd/rattle-pm) - Unofficial prototype package manager for Rattle, with a contract mutation tester that measures how strong each guarantee is.
 * [proofloop](https://github.com/vpetreski/proofloop) - Loop in which Claude writes a program and its proof from a human-written specification, and the kernel of AnTT, the proof checker under Anthropic's [Rattle](https://github.com/anthropics/rattle) language, accepts or rejects it. Comes with seven worked challenges, whose committed proofs CI checks again on every push.
+* [Apalache](https://github.com/apalache-mc/apalache) - Symbolic model checker for TLA+ and Quint.
+* [TLA+ Proof Manager](https://github.com/tlaplus/tlapm) - Core of the TLA+ Proof System: interprets TLA+ proofs and passes their obligations to backends such as SMT solvers, Zenon and Isabelle.
+* [P](https://github.com/p-org/P) - State-machine based programming language for modeling, specifying and checking distributed systems.
+* [Stateright](https://github.com/stateright/stateright) - Rust actor library with an embedded model checker for distributed systems.
+* [FizzBee](https://github.com/fizzbee-io/fizzbee) - Formal specification language and model checker for distributed systems, designed for developers.
+* [Veil](https://github.com/verse-lab/veil) - Framework embedded in Lean 4 for specifying, model checking and proving safety and liveness properties of transition systems, with a focus on distributed protocols.
+* [mCRL2](https://github.com/mCRL2org/mCRL2) - Specification language and toolset for modeling and verifying concurrent systems and protocols.
+* [nuXmv](https://nuxmv.fbk.eu/) - Symbolic model checker for synchronous finite-state and infinite-state systems. Distributed as binaries for non-commercial or academic use.
+* [ProB](https://prob.uni-duesseldorf.de/) - Animator and model checker for the B-Method, also available as a plug-in for Rodin.
+* [Rodin](https://event-b.org) - Eclipse-based platform for Event-B, with support for refinement and mathematical proof.
+* [FRET](https://github.com/NASA-SW-VnV/fret) - NASA tool for writing requirements in restricted English and translating them into formal logic.
+* [HOL Light](https://github.com/jrh13/hol-light) - Interactive theorem prover for higher-order logic.
+* [ACL2](https://github.com/acl2/acl2) - Theorem prover and applicative programming language, with its community library of books.
+* [mathlib4](https://github.com/leanprover-community/mathlib4) - Community mathematics library for Lean 4.
+* [CSLib](https://github.com/leanprover/cslib) - Computer science library for Lean 4.
+* [Iris-Lean](https://github.com/leanprover-community/iris-lean) - Lean 4 port of Iris, a higher-order concurrent separation logic framework.
+* [Archive of Formal Proofs](https://isa-afp.org/) - Refereed collection of proof libraries and developments checked in Isabelle.
+
+#### Program Verifiers
+
+* [Verus](https://github.com/verus-lang/verus) - Verifier for low-level systems code in Rust.
+* [Kani](https://github.com/model-checking/kani) - Bit-precise model checker for Rust.
+* [Creusot](https://github.com/creusot-rs/creusot) - Deductive verifier for Rust, built on Why3.
+* [Prusti](https://github.com/prusti/prusti) - Prototype Rust verifier built on Viper. Checks for panics and integer overflows by default, and for user-written contracts.
+* [Aeneas](https://github.com/AeneasVerif/aeneas) - Verification toolchain that translates Rust programs to proof assistants.
+* [hax](https://github.com/pereq-dev/hax) - Translates a large subset of Rust into formal languages such as Lean, F* and Rocq.
+* [Flux](https://github.com/flux-rs/flux) - Refinement types for Rust.
+* [Anneal](https://github.com/google/anneal) - Verifier for Rust, including unsafe code, with proofs in Lean 4. Alpha quality.
+* [Verify Rust Std](https://github.com/model-checking/verify-rust-std) - Community effort to verify the Rust standard library with several tools.
+* [CBMC](https://github.com/diffblue/cbmc) - Bounded model checker for C.
+* [ESBMC](https://github.com/esbmc/esbmc) - SMT-based context-bounded model checker for C, C++ and other languages.
+* [CPAchecker](https://github.com/sosy-lab/cpachecker) - Configurable software verification platform for C.
+* [Ultimate](https://github.com/ultimate-pa/ultimate) - Program analysis framework that includes the Automizer software verifier.
+* [SeaHorn](https://github.com/seahorn/seahorn) - Automated analysis framework for LLVM-based languages.
+* [SMACK](https://github.com/smackers/smack) - Verification toolchain that translates LLVM code to Boogie.
+* [VeriFast](https://github.com/verifast/verifast) - Modular verifier for C, Rust and Java programs, based on separation logic.
+* [VST](https://github.com/PrincetonUniversity/VST) - Verified Software Toolchain, for proving C programs correct in Rocq.
+* [Alive2](https://github.com/AliveToolkit/alive2) - Checks that LLVM optimizations preserve program behavior.
+* [KeY](https://github.com/KeYProject/key) - Deductive verifier for Java.
+* [OpenJML](https://github.com/OpenJML/OpenJML) - Verifier for Java programs annotated in the Java Modeling Language.
+* [VerCors](https://github.com/utwente-fmt/vercors) - Verifier for parallel and concurrent software.
+* [Stainless](https://github.com/epfl-lara/stainless) - Verification framework for higher-order Scala programs.
+* [Gobra](https://github.com/viperproject/gobra) - Modular verifier for Go, based on Viper.
+* [Nagini](https://github.com/viperproject/nagini) - Static verifier for Python 3, based on Viper.
+* [CrossHair](https://github.com/pschanely/CrossHair) - Analysis tool for Python that searches for counterexamples to contracts by symbolic execution.
+* [LemmaScript](https://github.com/midspiral/LemmaScript) - Verifies annotated TypeScript by generating Dafny or Lean 4 code. Tech preview.
+* [TLA-ts](https://github.com/aidenybai/tla-ts) - Translates TypeScript to TLA+ and model checks it.
+* [Certora Prover](https://github.com/Certora/CertoraProver) - Formal verification tool for smart contracts.
+* [hevm](https://github.com/argotorg/hevm) - Symbolic and concrete execution engine for the Ethereum Virtual Machine.
+* [Kontrol](https://github.com/runtimeverification/kontrol) - Verifies Foundry test suites symbolically with the K semantics of the Ethereum Virtual Machine.
+* [α,β-CROWN](https://github.com/Verified-Intelligence/alpha-beta-CROWN) - Neural network verifier based on bound propagation and branch and bound.
+
+#### SMT and SAT Solvers
+
+* [Z3](https://github.com/Z3Prover/z3) - SMT solver from Microsoft Research, used as a backend by many verifiers.
+* [cvc5](https://github.com/cvc5/cvc5) - Open-source SMT solver.
+* [Bitwuzla](https://github.com/bitwuzla/bitwuzla) - SMT solver for bit-vectors, floating-point arithmetic, arrays and uninterpreted functions.
+* [Yices 2](https://github.com/SRI-CSL/yices2) - SMT solver from SRI International.
+* [CaDiCaL](https://github.com/arminbiere/cadical) - SAT solver that can write proofs of unsatisfiability.
+
+#### Security Protocols and Cryptography
+
+* [Tamarin](https://github.com/tamarin-prover/tamarin-prover) - Prover for the symbolic verification of security protocols.
+* [ProVerif](https://bblanche.gitlabpages.inria.fr/proverif/) - Automatic verifier for cryptographic protocols in the symbolic model.
+* [Verifpal](https://github.com/symbolicsoft/verifpal) - Cryptographic protocol analyzer for practitioners and students. It searches for attacks within stated bounds, so a passing query is not a proof.
+* [EasyCrypt](https://github.com/EasyCrypt/easycrypt) - Proof assistant for game-based cryptographic proofs.
+* [Jasmin](https://github.com/jasmin-lang/jasmin) - Language and compiler for high-assurance, high-speed cryptography.
+* [Cryptol](https://github.com/GaloisInc/cryptol) - Domain-specific language for specifying cryptographic algorithms.
+* [SAW](https://github.com/GaloisInc/saw-script) - Software Analysis Workbench, which checks that code matches its specification, often one written in Cryptol.
+* [EverParse](https://github.com/project-everest/everparse) - Generates verified secure parsers from data format specifications.
+
+#### AI-Assisted Proof
+
+* [LeanDojo-v2](https://github.com/lean-dojo/LeanDojo-v2) - Framework for training, evaluating and deploying AI-assisted theorem provers for Lean 4.
+* [Lean Copilot](https://github.com/lean-dojo/LeanCopilot) - Uses large language models inside Lean to suggest tactics and search for proofs.
+* [lean-lsp-mcp](https://github.com/oOo0oOo/lean-lsp-mcp) - MCP server that gives language-model agents access to Lean diagnostics, goal states and search.
+* [Lean 4 Skills](https://github.com/cameronfreer/lean4-skills) - Workflow pack that guides coding agents through proving, reviewing and shortening Lean 4 proofs.
+* [AutoRocq](https://github.com/NUS-Program-Verification/AutoRocq) - Agent that develops Rocq proofs for program verification by interacting with the proof assistant.
+* [ReFlex](https://github.com/reflex-prover/reflex) - Refinement framework with which AI agents prove that existing distributed systems code meets a formal specification.
+* [Vero](https://github.com/sunblaze-ucb/vero) - Benchmark for repository-level verified code generation in Lean 4.
+* [Verina](https://github.com/sunblaze-ucb/verina) - Benchmark for verifiable code generation, covering code, specifications and proofs.
 
 #### Verified Systems and Libraries
 
@@ -72,6 +153,15 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [HACMS](https://www.darpa.mil/program/high-assurance-cyber-military-systems) - High-Assurance Cyber Military Systems.
   * [more Darpa "formal" tagged links](https://www.darpa.mil/tag-list?tt=78)
 * [Genode](http://genode.org/) - Novel OS architecture.
+* [CakeML](https://github.com/CakeML/cakeml) - Verified implementation of a significant subset of Standard ML.
+* [HACL*](https://github.com/hacl-star/hacl-star) - Verified cryptographic library written in F*.
+* [Fiat Cryptography](https://github.com/mit-plv/fiat-crypto) - Generates correct-by-construction code for cryptographic primitives.
+* [s2n-bignum](https://github.com/awslabs/s2n-bignum) - Big-number assembly routines for cryptography, each proved correct in HOL Light.
+* [Perennial](https://github.com/mit-pdos/perennial) - Framework and proofs for verifying concurrent storage and distributed systems written in Go.
+* [Verdi](https://github.com/uwplse/verdi) - Rocq framework for verifying distributed system implementations.
+* [Anvil](https://github.com/anvil-verifier/anvil) - Framework for building and verifying Kubernetes controllers, based on Verus.
+* [bedrock2](https://github.com/mit-plv/bedrock2) - Work-in-progress language and compiler for verified low-level programming.
+* [Signal verification](https://github.com/google-deepmind/code-verification) - Lean 4 security proofs for the compiled AArch64 machine code of Signal's libsignal.
 
 #### Coverage
 
@@ -81,6 +171,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 
 * [ivy-syntax-highlight](https://github.com/Consensys/ivy-syntax-highlight) (archived) - Bare minimum syntax highlight definitions (most likely incomplete) for the Ivy language.
 * [tla-plus-model-checking-helper](https://github.com/JwP-O7O/tla-plus-model-checking-helper) - Pure Python CLI for statically linting TLA+ specifications, diagnosing TLC counterexamples with state-by-state variable diffs and lasso-loop analysis, generating `.cfg` files, and scaffolding distributed-systems patterns.
+* [TLA+ for VS Code](https://github.com/tlaplus/vscode-tlaplus) - TLA+ language support for Visual Studio Code.
 
 ### Languages
 
@@ -100,6 +191,8 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Haskell](https://www.haskell.org/) - An advanced, purely functional programming language.
 * [Liquid Haskell](https://ucsd-progsys.github.io/liquidhaskell-blog/) - Refines Haskell's types with logical predicates for compile-time property enforcement.
 * [Elm](http://elm-lang.org/) - Type-safe functional programming language for declaratively creating web browser-based graphical user interfaces.
+* [Dafny](https://github.com/dafny-lang/dafny) - Programming language with built-in specifications and an automated verifier.
+* [F*](https://github.com/FStarLang/FStar) - Proof-oriented programming language.
 
 ## Hardware Verification
 
@@ -112,16 +205,26 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [riscv-formal](https://github.com/YosysHQ/riscv-formal) - A re-usable formal verification framework for RISC-V CPU designs.
 * [MCY](https://github.com/YosysHQ/mcy) - MCY is a new tool to help digital designers and project managers understand and improve testbench coverage. Given a self checking testbench, mcy generates 1000s of mutations by modifying individual signals in a post synthesis netlist. These mutations are then filtered using Formal Verification techniques, keeping only those that can cause an important change in the design's output. All mutated designs are run against the testbench to check that the testbench will detect and fail for a relevant mutation. The testbench can then be improved to get 100% complete coverage.
 * [EBMC](http://www.cprover.org/ebmc/) - EBMC is a Model Checker for hardware designs. It includes both bounded and unbounded analysis, i.e., it can both discover bugs and is also able to prove the absence of bugs. It can read Netlists (ISCAS89 format), Verilog, System Verilog and SMV files. Properties can be given in LTL or a fragment of System Verilog Assertions.
+* [rIC3](https://github.com/gipsyh/rIC3) - Hardware model checker based on the IC3 algorithm, for AIGER and BTOR2 models.
+* [Pono](https://github.com/stanford-centaur/pono) - Extensible SMT-based model checker.
+* [AVR](https://github.com/aman-goel/avr) - Property checker for state transition systems, based on equality abstraction.
+* [EQY](https://github.com/YosysHQ/eqy) - Equivalence checking with Yosys.
+* [UCLID5](https://github.com/uclid-org/uclid) - Integrated tool for modeling, verification and synthesis of computational systems.
+* [Kami](https://github.com/mit-plv/kami) - Rocq platform for specifying hardware and verifying it modularly.
+* [Sail](https://github.com/rems-project/sail) - Language for defining the instruction-set semantics of processors.
+* [Sail RISC-V model](https://github.com/riscv/sail-riscv) - Formal specification of the RISC-V architecture, written in Sail.
 
 #### Simulation
 
 * [Verilator](https://www.veripool.org/projects/verilator/wiki/Intro) - Verilator is  "the fastest free Verilog HDL simulator". From a verification perspective it supports *line coverage*, *signal toggle coverage* and limited specification of *functional coverage* using SystemVerilog Assertions. It also allows one to write testbenches in C++ or SystemC.
 * [Icarus Verilog](https://github.com/steveicarus/iverilog) - The excellent Icarus Verilog simulator. Slower than Verilator, but it supports full 4-state simulation (i.e. X's and Z's).
+* [GHDL](https://github.com/ghdl/ghdl) - VHDL simulator.
 
 #### Build Systems and Continuous Integration
 
 * [LibreCores CI](https://www.librecores.org/static/librecores-ci) - LibreCores CI is a service, which provides Continuous Integration of projects being hosted on LibreCores. The objective of the service is to improve the contributor experience and to increase trust to projects by providing automated testing and health metrics of the projects.
 * [FuseSoc](https://github.com/olofk/fusesoc) - FuseSoC is an award-winning package manager and a set of build tools for HDL (Hardware Description Language) code. Its main purpose is to increase reuse of IP (Intellectual Property) cores and be an aid for creating, building and simulating SoC solutions.
+* [OSS CAD Suite](https://github.com/YosysHQ/oss-cad-suite-build) - Nightly builds of open-source digital design and verification tools for several platforms.
 
 #### Test / Program / Code Generators
 
@@ -139,6 +242,8 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [svlint](https://github.com/dalance/svlint) - Linter for SystemVerilog.
 * [sv-parser](https://github.com/dalance/sv-parser) - SystemVerilog parser.
 * [Surelog](https://github.com/chipsalliance/Surelog) - SystemVerilog pre-processor and parser.
+* [slang](https://github.com/MikePopoloski/slang) - SystemVerilog compiler and language services.
+* [Verible](https://github.com/chipsalliance/verible) - SystemVerilog parser, style linter, formatter and language server.
 
 #### Testbench Frameworks
 
@@ -162,12 +267,26 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [USB 1.1 Test Suite](https://github.com/antmicro/usb-test-suite-testbenches) - Test suite for USB 1.1.
 * [Cocotb Verification IPs](https://github.com/themperek/cocotb-vivado) - Various cocotb packages for common interfaces: AXI/Ethernet/PCIE.
 * [RISC-V-TLM](https://github.com/mariusmm/RISC-V-TLM) - A SystemC transaction level model of RISC-V.
+* [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi) - AXI interface models for cocotb.
+* [wb2axip](https://github.com/ZipCPU/wb2axip) - Bus interconnects and bridges for AXI and Wishbone, most of them formally verified.
+
+### Languages
+
+* [Chisel](https://github.com/chipsalliance/chisel) - Hardware design language embedded in Scala.
+* [Amaranth](https://github.com/amaranth-lang/amaranth) - Hardware definition language and toolchain based on Python.
+* [Bluespec](https://github.com/B-Lang-org/bsc) - Compiler for the Bluespec hardware description language.
+* [Clash](https://github.com/clash-lang/clash-compiler) - Compiler from Haskell to VHDL, Verilog and SystemVerilog.
+* [SpinalHDL](https://github.com/SpinalHDL/SpinalHDL) - Hardware description language based on Scala that generates VHDL and Verilog.
+* [Kôika](https://github.com/mit-plv/koika) - Core language for rule-based hardware design, formalized in Rocq.
+* [Sparkle](https://github.com/Verilean/sparkle) - Hardware description language in Lean 4 that generates SystemVerilog, with proofs for the circuit shapes it supports.
 
 ## Blogs
 
 * [Dan Gisselquist Formal Verification Blogs](https://zipcpu.com/formal/formal.html) - Blog posts on formal verification.
 * [Verification Gentleman Blog](https://blog.verificationgentleman.com/) - Blog on verification topics.
 * [Bits, Bytes and Gates](https://bitsbytesgates.com/) - Blog covering formal verification and hardware design.
+* [Hillel Wayne](https://hillelwayne.com/tags/formal-methods) - Essays on formal methods in practice, including TLA+ and Alloy.
+* [Galois](https://galois.com/blog/category/formal-methods) - Formal methods posts from a company that applies them in industry.
 
 ## Conferences
 
@@ -175,6 +294,15 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [OSDA](https://osda.gitlab.io) - Workshop on Open Source Design Automation.
 * [CHIPS Alliance Workshop on Open Source Design Verification](https://www.chipsalliance.org) - Workshop on open source design verification.
 * [Workshop on Open-Source EDA Technology (WOSET)](https://woset-workshop.github.io) - Workshop on open-source EDA technology.
+* [CAV](https://conferences.i-cav.org/2026/) - International Conference on Computer Aided Verification.
+* [TACAS](https://etaps.org/2026/conferences/tacas/) - Tools and Algorithms for the Construction and Analysis of Systems, part of ETAPS.
+* [FMCAD](https://fmcad.org/FMCAD26/) - Formal Methods in Computer-Aided Design.
+* [NASA Formal Methods](https://shemesh.larc.nasa.gov/NFM) - Annual symposium on formal methods for critical systems.
+
+### Competitions
+
+* [SV-COMP](https://sv-comp.sosy-lab.org/2026/) - Competition on Software Verification.
+* [Hardware Model Checking Competition](https://hwmcc.github.io/2025) - Competition for hardware model checkers, with BTOR2 and AIGER tracks.
 
 ## Books
 
@@ -188,6 +316,13 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [HoTT: Homotopy Type Theory: Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/)
   * [pdf](http://saunders.phil.cmu.edu/book/hott-online.pdf)
 * [MCB: Mathematical Components](https://math-comp.github.io/mcb/)
+* [Program Proofs](https://mitpressbookstore.mit.edu/book/9780262546232) - Textbook by K. Rustan M. Leino on specifying and proving programs in Dafny.
+* [Concrete Semantics](https://concrete-semantics.in.tum.de) - Programming language semantics with Isabelle/HOL, by Tobias Nipkow and Gerwin Klein.
+* [Formal Reasoning About Programs](https://github.com/achlipala/frap) - Adam Chlipala's book and Rocq code on proving programs correct.
+* [Programming Language Foundations in Agda](https://plfa.github.io) - Introduction to programming language theory in Agda.
+* [Theorem Proving in Lean 4](https://lean-lang.org/theorem_proving_in_lean4/) - Official introduction to proving theorems in Lean 4.
+* [Mathematics in Lean](https://github.com/leanprover-community/mathematics_in_lean) - Tutorial on formalizing mathematics with Lean and mathlib.
+* [The Hitchhiker's Guide to Logical Verification](https://github.com/lean-forward/logical_verification_2026) - Lean 4 files that accompany the 2026 edition of the guide.
 
 ## Courses
 
@@ -203,6 +338,11 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Benjamin Pierce - Software Foundations Course](https://www.youtube.com/playlist?list=PLGCr8P_YncjUT7gXUVJWSoefQ40gTOz89)
 * [Lean 4 from Scratch - Jannes Stubbemann](https://www.youtube.com/playlist?list=PLDYDbr2AVILY) - Beginner video course on Lean 4 in 29 short episodes, presented by an AI avatar, with [exercises](https://github.com/stubbi/lean-4-from-scratch).
 * [Learning Automated Theorem Proving](https://cs.stackexchange.com/questions/820/learning-automated-theorem-proving) - Stackexchange post about learning.
+* [Learn TLA+](https://www.learntla.com) - Free online guide to TLA+ for beginners.
+* [Natural Number Game](https://github.com/leanprover-community/NNG4) - Browser game that teaches Lean 4 by building up the natural numbers.
+* [Systems Verification](https://tchajed.github.io/sys-verif-fa25/) - Course website from Fall 2025, by Tej Chajed.
+* [TLA+ Examples](https://github.com/tlaplus/Examples) - Collection of TLA+ specifications of varying complexity.
+* [BlockingQueue](https://github.com/lemmy/BlockingQueue) - TLA+ tutorial in which each git commit introduces a new concept.
 
 ## More
 
@@ -222,4 +362,10 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Creating drones that can't be hacked](https://www.youtube.com/watch?v=4oONdV5RYp8)
 * [HACMS: Protecting Military Systems from Hackers](https://www.youtube.com/watch?v=OyqNpn6JpBk)
 * [Awesome Proofs](https://ukituki.github.io/awesome-proofs/) - Directory of public Lean 4 projects applied to law, finance, physics, AI and software, with scope notes and CC0 data.
-
+* [practical-fm](https://github.com/ligurio/practical-fm) - List of companies that use formal methods.
+* [awesome-provable](https://github.com/awesomo4000/awesome-provable) - Links on formal methods and provable code.
+* [awesome-coq](https://github.com/rocq-community/awesome-coq) - Libraries, plugins, tools and verification projects for Rocq.
+* [awesome-rust-formalized-reasoning](https://github.com/newca12/awesome-rust-formalized-reasoning) - Formal reasoning projects for or written in Rust.
+* [awesome-open-hardware-verification](https://github.com/ben-marshall/awesome-open-hardware-verification) - Free and open-source hardware verification tools and frameworks.
+* [HDL awesome](https://github.com/hdl/awesome) - Resources for hardware design and verification.
+* [Ethereum formal verification overview](https://github.com/leonardoalt/ethereum_formal_verification_overview) - Overview of formal verification projects in the Ethereum ecosystem.
