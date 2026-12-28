@@ -167,6 +167,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Anvil](https://github.com/anvil-verifier/anvil) - Framework for building and verifying Kubernetes controllers, based on Verus.
 * [bedrock2](https://github.com/mit-plv/bedrock2) - Work-in-progress language and compiler for verified low-level programming.
 * [Signal verification](https://github.com/google-deepmind/code-verification) - Lean 4 security proofs for the compiled AArch64 machine code of Signal's libsignal v0.105.4 in a command-line harness, under stated cryptographic idealizations.
+* [Neuramance Formal Compliance CLI & Playground](https://neuramancehq.github.io/formal-compliance-cli/) - Seven `%default total` Idris 2 statutory compliance and exact-cent accounting kernels compiled via LLVM 24 to freestanding `0`-import Wasm64 modules with an interactive browser proof playground.
 
 #### Coverage
 
