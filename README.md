@@ -60,6 +60,9 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [FRET](https://github.com/NASA-SW-VnV/fret) - NASA tool for writing requirements in restricted English and translating them into formal logic.
 * [HOL Light](https://github.com/jrh13/hol-light) - Interactive theorem prover for higher-order logic.
 * [ACL2](https://github.com/acl2/acl2) - Theorem prover and applicative programming language, with its community library of books.
+* [TLC](https://github.com/tlaplus/tlaplus) - Model checker for TLA+ specifications, in the repository of the TLA+ command-line tools.
+* [NuSMV](https://nusmv.fbk.eu/) - Symbolic model checker based on binary decision diagrams and SAT solving.
+* [PVS](https://github.com/SRI-CSL/PVS) - Verification system that combines a specification language with a theorem prover.
 
 #### Proof Libraries
 
@@ -67,6 +70,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [CSLib](https://github.com/leanprover/cslib) - Computer science library for Lean 4.
 * [Iris-Lean](https://github.com/leanprover-community/iris-lean) - Lean 4 port of Iris, a higher-order concurrent separation logic framework.
 * [Archive of Formal Proofs](https://isa-afp.org/) - Refereed collection of proof libraries and developments checked in Isabelle.
+* [Iris](https://iris-project.org/) - Higher-order concurrent separation logic framework, implemented and verified in Rocq.
 
 #### Program Verifiers
 
@@ -107,6 +111,9 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Frama-C](https://frama-c.com/) - Frama-C is an extensible and collaborative platform dedicated to source-code analysis of C software.
 * [SPARK](https://www.adacore.com/languages/spark) - A subset of [Ada](https://en.wikipedia.org/wiki/Ada_(programming_language)) designed for deductive formal verification, with preconditions, postconditions, loop invariants, and termination variants. Supports modular, incremental verification of absence of runtime errors and functional correctness. The toolchain can be installed through the [Alire](https://alire.ada.dev/) package manager.
 * [Zean](https://github.com/okcontract/zean) - Translates Zig's analyzed intermediate representation (AIR) into executable Lean 4 models of supported functions. You state what a function should do and prove it in Lean; the memory verifier uses Lean's `Std.WP` and `vcgen`.
+* [Boogie](https://github.com/boogie-org/boogie) - Intermediate verification language on which other verifiers are built, including the one for Dafny.
+* [KLEE](https://github.com/klee/klee) - Symbolic execution engine for LLVM bitcode.
+* [Java PathFinder](https://github.com/javapathfinder/jpf-core) - Extensible software model checking framework for Java bytecode.
 
 #### SMT and SAT Solvers
 
@@ -299,11 +306,18 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [TACAS](https://etaps.org/2026/conferences/tacas/) - Tools and Algorithms for the Construction and Analysis of Systems, part of ETAPS.
 * [FMCAD](https://fmcad.org/FMCAD26/) - Formal Methods in Computer-Aided Design.
 * [NASA Formal Methods](https://shemesh.larc.nasa.gov/NFM) - Annual symposium on formal methods for critical systems.
+* [FM](https://www.fmeurope.org/symposia) - International Symposium on Formal Methods, organized by Formal Methods Europe.
+* [ITP](https://drops.dagstuhl.de/entities/conference/itp) - Proceedings of the International Conference on Interactive Theorem Proving.
+* [CPP](https://sigplan.org/Conferences/CPP/) - ACM SIGPLAN conference on Certified Programs and Proofs, co-located with POPL.
+* [VMCAI](https://conf.researchr.org/series/VMCAI) - Verification, Model Checking, and Abstract Interpretation, co-located with POPL.
 
 ### Competitions
 
 * [SV-COMP](https://sv-comp.sosy-lab.org/2026/) - Competition on Software Verification.
 * [Hardware Model Checking Competition](https://hwmcc.github.io/2025) - Competition for hardware model checkers, with BTOR2 and AIGER tracks.
+* [SMT-COMP](https://smt-comp.github.io) - Annual competition for SMT solvers.
+* [VerifyThis](https://verifythis.github.io) - On-site program verification competition with three timed challenges.
+* [VNN-COMP](https://arxiv.org/abs/2512.19007) - Report on the 2025 International Verification of Neural Networks Competition.
 
 ## Books
 
@@ -324,6 +338,8 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Theorem Proving in Lean 4](https://lean-lang.org/theorem_proving_in_lean4/) - Official introduction to proving theorems in Lean 4.
 * [Mathematics in Lean](https://github.com/leanprover-community/mathematics_in_lean) - Tutorial on formalizing mathematics with Lean and mathlib.
 * [The Hitchhiker's Guide to Logical Verification](https://github.com/lean-forward/logical_verification_2026) - Textbook on Lean 4 and logical verification, 2026 edition, as PDF with its Lean files.
+* [Principles of Model Checking](https://mitpress.mit.edu/9780262026499/principles-of-model-checking/) - Textbook by Christel Baier and Joost-Pieter Katoen.
+* [Specifying Systems](https://lamport.azurewebsites.net/tla/book.html) - Leslie Lamport's book on TLA+, with a tutorial and reference manual.
 
 ## Courses
 
