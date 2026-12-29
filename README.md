@@ -114,6 +114,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Boogie](https://github.com/boogie-org/boogie) - Intermediate verification language on which other verifiers are built, including the one for Dafny.
 * [KLEE](https://github.com/klee/klee) - Symbolic execution engine for LLVM bitcode.
 * [Java PathFinder](https://github.com/javapathfinder/jpf-core) - Extensible software model checking framework for Java bytecode.
+* [Open Rattle](https://openrattle.org/) - Community fork of Rattle, a Rust-like language whose programs carry machine-checked proofs, with its proof assistant AnTT.
 
 #### SMT and SAT Solvers
 
