@@ -295,6 +295,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Bits, Bytes and Gates](https://bitsbytesgates.com/) - Blog covering formal verification and hardware design.
 * [Hillel Wayne](https://hillelwayne.com/tags/formal-methods) - Essays on formal methods in practice, including TLA+ and Alloy.
 * [You Already Know Formal Methods](https://www.galois.com/articles/you-already-know-formal-methods) - Introductory article by Galois that relates everyday engineering skills to formal methods.
+* [Hackerbane: Smart Contract Audit, Bug Bounty, and Formal Verification](https://hackerbane.com/research/smart-contract-audit-vs-bug-bounty-vs-formal-verification) - Technical comparison of manual auditing, Lean 4 formal verification, and bug bounties for smart contracts.
 
 ## Conferences
 
