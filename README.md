@@ -360,6 +360,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Systems Verification](https://tchajed.github.io/sys-verif-fa25/) - Course website from Fall 2025, by Tej Chajed.
 * [TLA+ Examples](https://github.com/tlaplus/Examples) - Collection of TLA+ specifications of varying complexity.
 * [BlockingQueue](https://github.com/lemmy/BlockingQueue) - TLA+ tutorial in which each git commit introduces a new concept.
+* [Rattle Language](https://rattlelang.net/) - Unofficial tutorials, examples and comparisons for the Rattle programming language.
 
 ## More
 
