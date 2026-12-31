@@ -148,6 +148,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) - Lean 4 workbench and Linux CLI for mathematical proofs, with independent Lean checks of all original goals.
 * [Proven](https://github.com/proven-api/Proven) - API framework for coding agents, built on Rattle. People approve AnTT contracts, and an agent writes the handlers and machine-checked proofs.
 * [proofloop](https://github.com/vpetreski/proofloop) - Loop in which Claude writes a program and its proof from a human-written specification, and the kernel of AnTT, the proof checker under Anthropic's [Rattle](https://github.com/anthropics/rattle) language, accepts or rejects it. Comes with seven worked challenges, whose committed proofs CI checks again on every push.
+* [Vexil](https://github.com/l4rp7/vexil) - Zero-dependency Rust scientific verification language and kernel built for AI agents. Checks exact arbitrary-precision BigInt Sylvester PSD and linear conservation invariants, exports Lean 4 `Int` theorems, and verifies tamper-evident LaTeX/PDF preprints against SHA-256 witnesses over stdio MCP.
 
 #### Verified Systems and Libraries
 
