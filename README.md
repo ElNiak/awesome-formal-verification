@@ -379,6 +379,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Creating drones that can't be hacked](https://www.youtube.com/watch?v=4oONdV5RYp8)
 * [HACMS: Protecting Military Systems from Hackers](https://www.youtube.com/watch?v=OyqNpn6JpBk)
 * [Awesome Proofs](https://ukituki.github.io/awesome-proofs/) - Directory of public Lean 4 projects applied to law, finance, physics, AI and software, with scope notes and CC0 data.
+* [Rattle Field Guide](https://rattle-lang.org) - Independent community field guide, tutorial, syntax cheatsheet, Rust/Lean/Verus comparison, and searchable ecosystem index for Anthropic's Rattle language and AnTT proof assistant ([source](https://github.com/rattle-community/rattle-lang.org)).
 * [practical-fm](https://github.com/ligurio/practical-fm) - List of companies that use formal methods.
 * [awesome-provable](https://github.com/awesomo4000/awesome-provable) - Links on formal methods and provable code.
 * [awesome-coq](https://github.com/rocq-community/awesome-coq) - Libraries, plugins, tools and verification projects for Rocq.
