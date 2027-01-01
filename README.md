@@ -167,6 +167,7 @@ Welcome to the ultimate list of resources for formal verification/model checking
 * [Anvil](https://github.com/anvil-verifier/anvil) - Framework for building and verifying Kubernetes controllers, based on Verus.
 * [bedrock2](https://github.com/mit-plv/bedrock2) - Work-in-progress language and compiler for verified low-level programming.
 * [Signal verification](https://github.com/google-deepmind/code-verification) - Lean 4 security proofs for the compiled AArch64 machine code of Signal's libsignal v0.105.4 in a command-line harness, under stated cryptographic idealizations.
+* [shrincs-proofs](https://github.com/bitcoin-2050/shrincs-proofs) - Lean 4 and Rocq proofs that a Rust crate and a C library accept a SHRINCS hash-based signature exactly when BIP 363 does.
 
 #### Coverage
 
